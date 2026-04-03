@@ -1,0 +1,86 @@
+Schafer Labs Source Available License (SL-SAL) v1.0
+
+Copyright (c) 2026 Nicholas Schafer and Schafer Labs LLC. All rights reserved.
+
+1. Grant of Rights
+
+Subject to the terms of this License, you are granted a non-exclusive, worldwide,
+royalty-free license to use, copy, modify, and distribute this software for
+internal, non-commercial purposes.
+
+Permitted use includes:
+- Personal use
+- Educational use
+- Internal use within organizations, including commercial companies,
+  government entities, and military units, provided such use is not tied
+  to revenue generation
+
+2. Non-Commercial Restriction
+
+You may not, without prior written permission from Schafer Labs LLC:
+
+- Sell, sublicense, or commercially distribute this software or any derivative works
+- Offer this software as a hosted or managed service (including SaaS)
+- Provide paid support, consulting, or services based on this software
+- Use this software in connection with any revenue-generating activity,
+  contract, or commercial offering
+- Integrate this software into any product or service that is sold, licensed,
+  or otherwise monetized
+
+Any use of this software that directly or indirectly generates revenue requires
+a separate commercial license from Schafer Labs LLC.
+
+3. Commercial Licensing
+
+Commercial use, licensing, and partnership inquiries must be directed to:
+
+contact@schaferlabs.dev
+
+4. Government and Military Use
+
+Government entities and military organizations may use this software for
+internal, non-commercial purposes.
+
+Any contractor, subcontractor, or commercial entity using this software in
+support of a revenue-generating contract must obtain a commercial license.
+
+5. Contributions
+
+By submitting any contributions (including code, documentation, or other materials),
+you grant Nicholas Schafer and Schafer Labs LLC a perpetual, irrevocable,
+worldwide, royalty-free, transferable, and sublicensable license to use, modify,
+distribute, and incorporate those contributions into the software and any
+derivative works.
+
+6. Redistribution
+
+Redistribution of this software is permitted only if:
+- This License is included in its entirety
+- All copyright notices are preserved
+- The software remains subject to the same restrictions described herein
+
+7. No Warranty
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE,
+ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+8. Termination
+
+Any use of this software in violation of this License will automatically terminate
+the rights granted herein.
+
+9. Reservation of Rights
+
+All rights not expressly granted by this License are reserved by Nicholas Schafer
+and Schafer Labs LLC.
+
+10. No Open Source Grant
+
+This License is not an open source license and does not grant rights under any
+OSI-approved open source license.
