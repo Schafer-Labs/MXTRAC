@@ -1,0 +1,44 @@
+# Contributing
+
+Thanks for your interest in contributing!
+
+## License Agreement
+
+By contributing to this project, you agree that:
+
+- Your contributions will be licensed under the same license as the project (SLSAL v1.1)
+- You grant Schafer Labs LLC the right to use, modify, and commercially license your contributions
+
+## What You Can Contribute
+
+We welcome:
+- Bug fixes
+- Performance improvements
+- Documentation updates
+- Non-commercial feature enhancements
+
+## What to Avoid
+
+Please avoid submitting contributions that:
+- Introduce licensing conflicts
+- Depend on proprietary or restricted code
+- Are intended for commercial forks or resale
+
+## Contributor License Intent
+
+This project is source-available, not open-source, and is designed to:
+- Allow free use and modification
+- Prevent commercial exploitation by third parties
+
+If you are looking to build commercial solutions on top of this project,
+please contact us for a commercial license.
+
+## How to Contribute
+
+1. Fork the repository
+2. Create a feature branch
+3. Submit a pull request with a clear description
+
+---
+
+We appreciate your contributions and support!
